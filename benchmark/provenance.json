@@ -1,0 +1,80 @@
+{
+  "panel_size": 160,
+  "active": 100,
+  "activity_not_detected": 60,
+  "length_range": [
+    10,
+    48
+  ],
+  "cohort_counts": {
+    "Wan et al. 2024 / APEX 送测组": [
+      69,
+      41,
+      28
+    ],
+    "Wan et al. 2024 / 打分函数送测组": [
+      15,
+      4,
+      11
+    ],
+    "Torres et al. 2025 / 人体蛋白片段": [
+      39,
+      36,
+      3
+    ],
+    "Yan et al. 2026 / 山羊肠道": [
+      16,
+      2,
+      14
+    ],
+    "Zhang et al. 2025 / 微生物基因组验证组": [
+      21,
+      17,
+      4
+    ]
+  },
+  "excluded_review_records": {
+    "pending": 33,
+    "excluded": 35,
+    "supplementary": 35
+  },
+  "amp_predictor": {
+    "website_and_cli_release": "v1.0.5",
+    "evaluation_image_version": "v1.0.4",
+    "evaluation_image_config_digest": "sha256:5c6717c57bd5962612ffae752eb47a72bb4a960b9dbc266afde5d6e1158b7f3a",
+    "model_revision": "fb624fa3797699dcaa1eed3a3537eb39e0ec72b9",
+    "model_assets_sha256": {
+      "cnn/predict.py": "54f75de875ea625f80ddacb4491084336879ab00d650aa62c4698c19bdd4e077",
+      "cnn/best_model_weights.pth": "e857126d0cbff3d5cdddf0bd159afd051118144c2e8355708272f505153a246c",
+      "cnn/final_model_results.json": "b826caf8488dd05f40804aea863c479db5fc50ea78ef88d9daef52a748af4267",
+      "transformer/predict.py": "24f2330e3f4c16c0debcf82d7b5ceebc8f70639e8706b77375254b586f9b74b2",
+      "transformer/best_hybrid_transformer_model.pth": "4a7a5f96deb6606c97dec52200ce089b1bad6ca5eafba495979f9825e983a8f1",
+      "features/aaindex6.xlsx": "2b2ee7d7420c334f6227cb9d29a415d594f983182b9d5f7d019731a3eb6b75cc"
+    },
+    "device": "cpu",
+    "torch_version": "2.4.1+cpu",
+    "cpu_threads": 2
+  },
+  "amp_scanner_feb2020": {
+    "model": "021820_FULL_MODEL.h5",
+    "model_sha256": "d56226f03fa5607923bb5b02ae9fead711c9923d1e100e4cba29e05f1db27bb4",
+    "author_cli_sha256": "10244156a0e25d874a6d339cc883176d2a7984abbae558c357db0268314edf5c",
+    "python": "3.6.13",
+    "keras": "2.2.4",
+    "tensorflow": "1.12.0",
+    "biopython": "1.69",
+    "n": 160,
+    "device": "cpu"
+  },
+  "ampir": {
+    "runtime": [
+      "R version 4.5.3 (2026-03-11)",
+      "ampir 1.1.0",
+      "model mature; min_len 5",
+      "caret 7.0.1",
+      "kernlab 0.9.33",
+      "finite scores 160"
+    ],
+    "mature_model_sha256": "917bba5cbe35bb81341d5e553ed3f03b978ee384f4407acb76bc8e34c0e1c332"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "source": "https://www.dveltri.com/ascan/v2/data/AMP_Scan2_Feb2020_Dataset.zip",
+  "archive_sha256": "e5d2ea0534f05961b7a011a269dc84f29e2fe8ba0a0e106289061766269191e1",
+  "code_sha256": "6dc9a916201ce27d556a8b9c15ec3e57c2e97b2343b67857cce32e497384b1b6",
+  "reference_files": {
+    "AMPS_02182020.fasta": {
+      "records": 2021,
+      "sha256": "1bdbdaf7da2ad05cbfc79faa976ae3877b7c154f493e525ad8593486b5dfee87"
+    },
+    "DECOYS_02182020.fasta": {
+      "records": 2021,
+      "sha256": "704aea75885d65dae68be963c8147f747bf8735f86fac2bf467ce936cebdb172"
+    }
+  },
+  "queries": 160,
+  "flags": {
+    "exact_hits": [],
+    "global_80pct_hits": [],
+    "full_containment_hits": [
+      "EXT133",
+      "EXT137"
+    ],
+    "reference_contained_hits": [],
+    "flagged": [
+      "EXT133",
+      "EXT137"
+    ]
+  },
+  "max_similarity": 0.61538462
+}

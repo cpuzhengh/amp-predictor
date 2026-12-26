@@ -1,6 +1,6 @@
-# AMP Predictor v1.0.5 · model review
+# AMP Predictor v1.0.5
 
-This local review package reproduces the CNN and Transformer sequence scores from AMP Predictor v1.0.5. Its model revision is `fb624fa3797699dcaa1eed3a3537eb39e0ec72b9`. The standalone CLI uses the archived model architectures, residue encoding and model parameters.
+This repository reproduces the CNN and Transformer sequence scores from AMP Predictor v1.0.5. Its model revision is `fb624fa3797699dcaa1eed3a3537eb39e0ec72b9`. The standalone CLI uses the archived model architectures, residue encoding and model parameters.
 
 ## Included files
 
@@ -15,7 +15,7 @@ This local review package reproduces the CNN and Transformer sequence scores fro
 
 ## Required model assets
 
-The review package supplies checksums. Supply the three original inference assets separately in the layout below. The AAindex table is a residue-feature lookup used by both models. Confirm its source and redistribution terms before including it in a public release.
+Download the two original checkpoints, the AAindex feature table and their SHA-256 manifest from [release v1.0.5](https://github.com/cpuzhengh/amp-predictor/releases/tag/v1.0.5). Verify them with `sha256sum -c SHA256SUMS` in the download directory, then place them in the layout below. The AAindex table is a residue-feature lookup used by both models.
 
 ```text
 model_bundle/
@@ -47,9 +47,9 @@ Use `--model cnn` or `--model transformer` for one model and `--threads` to set 
 
 Input accepts the 20 standard amino acids, with 1–50 residues per peptide and up to 10,000 records. FASTA record order and duplicate sequences are retained. An AMP call requires a raw score **strictly greater than 0.5**. The CSV represents dual-model agreement with `consensus_positive=1` when both scores meet this rule. The scores have no probability calibration for experimental activity.
 
-## Release review
+## External benchmark
 
-The examples are synthetic. The review package excludes checkpoint binaries, the AAindex workbook, web application code, deployment files, experimental reference records and benchmark data. License and redistribution decisions remain with the project owners.
+The [external benchmark](benchmark/README.md) contains the 160-peptide literature panel, raw prediction scores, descriptor values, provenance and a script to reproduce the reported tables. The six local CLI examples are synthetic.
 
 ## Local verification
 
